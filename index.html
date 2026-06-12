@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analisador de Matrizes e Sistemas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Analisador de Matrizes</h1>
+
+    <div class="tabs">
+        <button id="btnTab2" class="tab-btn active" onclick="switchTab(2)">Matriz 2x2</button>
+        <button id="btnTab3" class="tab-btn" onclick="switchTab(3)">Matriz 3x3</button>
+    </div>
+
+    <!-- Interface Matriz 2x2 -->
+    <div id="m2x2" class="matrix-container active">
+        <div class="matrix-wrapper">
+            <div class="bracket left">[</div>
+            <div class="matrix-grid grid-2x2">
+                <input type="number" id="m2_a" placeholder="a" value="1">
+                <input type="number" id="m2_b" placeholder="b" value="2">
+                <input type="number" id="m2_c" placeholder="c" value="3">
+                <input type="number" id="m2_d" placeholder="d" value="4">
+            </div>
+            <div class="bracket right">]</div>
+        </div>
+        <button class="btn-calc" onclick="calcular2x2()">Calcular Determinante</button>
+    </div>
+
+    <!-- Interface Matriz 3x3 -->
+    <div id="m3x3" class="matrix-container">
+        <div class="matrix-wrapper">
+            <div class="bracket left">[</div>
+            <div class="matrix-grid grid-3x3">
+                <input type="number" id="m3_a" placeholder="a" value="1">
+                <input type="number" id="m3_b" placeholder="b" value="2">
+                <input type="number" id="m3_c" placeholder="c" value="3">
+                <input type="number" id="m3_d" placeholder="d" value="4">
+                <input type="number" id="m3_e" placeholder="e" value="5">
+                <input type="number" id="m3_f" placeholder="f" value="6">
+                <input type="number" id="m3_g" placeholder="g" value="7">
+                <input type="number" id="m3_h" placeholder="h" value="8">
+                <input type="number" id="m3_i" placeholder="i" value="9">
+            </div>
+            <div class="bracket right">]</div>
+        </div>
+        <button class="btn-calc" onclick="calcular3x3()">Calcular Determinante</button>
+    </div>
+
+    <div id="resultBox" class="result-box">
+        <div class="result-det" id="resDet">Determinante = 0</div>
+        <div class="result-status" id="resStatus">Status</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
